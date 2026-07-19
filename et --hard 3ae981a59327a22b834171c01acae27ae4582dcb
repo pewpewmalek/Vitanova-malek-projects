@@ -1,0 +1,104 @@
+[33mcommit 941da578f501c3109102f796201296c0ff4e220b[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Merge: e8ada5f f12ff1b
+Author: pewpewmalek <malek.sherif.018@gmail.com>
+Date:   Sat Jul 18 17:16:46 2026 +0300
+
+    Merge pull request #7 from pewpewmalek/HTML-Phase-1
+    
+    Merge pull request #6 from pewpewmalek/main
+
+[33mcommit f12ff1bed0f9e83ddd58985baa8b97f1fe6da9e8[m[33m ([m[1;31morigin/HTML-Phase-1[m[33m)[m
+Merge: b0ca3a5 e8ada5f
+Author: pewpewmalek <malek.sherif.018@gmail.com>
+Date:   Sat Jul 18 17:15:22 2026 +0300
+
+    Merge pull request #6 from pewpewmalek/main
+    
+    all phase 0 tasks
+
+[33mcommit e8ada5f9b6ae6c45f511c6b660ffdc283dbde937[m
+Merge: 3ae981a 098dbc0
+Author: pewpewmalek <malek.sherif.018@gmail.com>
+Date:   Fri Jul 17 00:12:53 2026 +0300
+
+    Merge pull request #5 from pewpewmalek/phase-3
+    
+    Phase 3
+
+[33mcommit 098dbc0b2549f22e1321ac1d8e205278e759fec3[m[33m ([m[1;31morigin/phase-3[m[33m, [m[1;32mphase-3[m[33m)[m
+Author: pewpewmalek <malek.sherif.018@gmail.com>
+Date:   Thu Jul 16 23:00:49 2026 +0300
+
+    :sparkles: phase 3 python
+
+[33mcommit 5044e96d6e271c54647aae2d5fab9bf81e45e22a[m
+Author: pewpewmalek <malek.sherif.018@gmail.com>
+Date:   Thu Jul 16 22:57:36 2026 +0300
+
+    :sparkles: phase 3 tasks python
+
+[33mcommit 3ae981a59327a22b834171c01acae27ae4582dcb[m
+Merge: 2e93710 b0ca3a5
+Author: pewpewmalek <malek.sherif.018@gmail.com>
+Date:   Sun Jul 12 16:01:16 2026 +0300
+
+    Merge pull request #4 from pewpewmalek/HTML-Phase-1
+    
+    :sparkle: html phase 1 tasks
+
+[33mcommit b0ca3a549ad2e13d44c6ad097984d9064be262ec[m[33m ([m[1;32mHTML-Phase-1[m[33m)[m
+Author: pewpewmalek <malek.sherif.018@gmail.com>
+Date:   Sun Jul 12 16:00:40 2026 +0300
+
+    :sparkle: html phase 1 tasks
+
+[33mcommit 2e937102b45a42364fb9ba50187d2a395a9055b1[m
+Merge: 1d5e710 c1b7792
+Author: pewpewmalek <malek.sherif.018@gmail.com>
+Date:   Sun Jul 12 15:57:53 2026 +0300
+
+    Merge pull request #3 from pewpewmalek/HTML-Phase-0
+    
+    :sparkle: phase 0 HTML Files
+
+[33mcommit c1b7792d24d82c320bd4533c199f4b3145685ccd[m[33m ([m[1;31morigin/HTML-Phase-0[m[33m, [m[1;32mHTML-Phase-0[m[33m)[m
+Author: pewpewmalek <malek.sherif.018@gmail.com>
+Date:   Sun Jul 12 15:57:12 2026 +0300
+
+    :sparkle: phase 0 HTML Files
+
+[33mcommit 1d5e7107a3bcc930c6d0817aa825f0762070936a[m
+Merge: be00ec4 79b050b
+Author: pewpewmalek <malek.sherif.018@gmail.com>
+Date:   Sun Jul 12 15:44:50 2026 +0300
+
+    Merge pull request #2 from pewpewmalek/Python-phase-1
+    
+    :sparkles: tasks 8 - 17 python phase one
+
+[33mcommit 79b050bb6a3010f9e3fa59c76ce686de98b0a5dc[m[33m ([m[1;31morigin/Python-phase-1[m[33m, [m[1;32mPython-phase-1[m[33m)[m
+Author: pewpewmalek <malek.sherif.018@gmail.com>
+Date:   Sun Jul 12 15:43:20 2026 +0300
+
+    :sparkles: tasks 8 - 17 python phase one
+
+[33mcommit be00ec42ae1e94c652b563ac3311423c02ce8bec[m
+Merge: d6f1cdd 171f0af
+Author: pewpewmalek <malek.sherif.018@gmail.com>
+Date:   Sun Jul 12 15:31:15 2026 +0300
+
+    Merge pull request #1 from pewpewmalek/python-phase-0
+    
+    :sparkles: phase 0 python tasks
+
+[33mcommit 171f0afa137acdf2511079ecb695a44b73792e19[m[33m ([m[1;31morigin/python-phase-0[m[33m, [m[1;32mpython-phase-0[m[33m)[m
+Author: pewpewmalek <malek.sherif.018@gmail.com>
+Date:   Sun Jul 12 15:30:00 2026 +0300
+
+    :sparkles: phase 0 python tasks
+
+[33mcommit d6f1cdde4fafdaa44ed3ebd0693145fae061c79d[m
+Author: pewpewmalek <malek.sherif.018@gmail.com>
+Date:   Sun Jul 12 15:16:51 2026 +0300
+
+    Initial commit
